@@ -24,7 +24,7 @@
 | [08　聚类](./markdown/数据科学的数学基础.md#chapter-8-clustering) | Voronoi 图、k-center、Lloyd 算法、k-means++ |
 | [09　分类](./markdown/数据科学的数学基础.md#chapter-9-classification) | 分类损失、次梯度、几何间隔、感知机收敛证明 |
 
-笔记用 Markdown 和 LaTeX 写成。如果网页上有公式显示不全，可以下载 Markdown 文件，在 Obsidian 的阅读视图里打开。
+笔记用 Markdown 和 LaTeX 写成。不建议直接使用GitHub网页阅读，建议下载 Markdown 文件，在 Obsidian 的阅读视图里打开。
 
 ## 使用许可
 
