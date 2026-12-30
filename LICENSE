@@ -63,3 +63,121 @@
 
 本笔记按现状提供，作者不保证内容完整、准确或适合特定用途。
 本许可为独立的自定义许可。作者保留未明确授予的权利。
+
+License for the Course Notes on Mathematical Foundations for Data Science
+Version 1.0
+
+1. Scope
+
+This License is granted by the compiler of the course notes on
+Mathematical Foundations for Data Science (hereinafter referred to as
+the "Author").
+
+"Licensed Material" refers solely to the original expression contained
+in these notes, including their Markdown, PDF, and other versions, for
+which the Author holds copyright and has the authority to grant rights
+under this License.
+
+Original text from course slides, figures and tables created by others,
+and other third-party materials are excluded from the scope of this
+License. Use of such materials requires permission from the respective
+rights holders or another lawful basis. The Author claims no exclusive
+rights over commonly used mathematical formulas, facts, or other
+content that is not protected by copyright under applicable law.
+This License does not restrict any use permitted by law without
+authorization.
+
+
+2. Permitted Uses
+
+Subject to compliance with all of the following conditions, the Author
+grants eligible users a worldwide, royalty-free, non-exclusive license
+for the duration of the Author's copyright protection.
+
+Users may reproduce, print, convert into other formats, translate,
+annotate, and adapt the Licensed Material for non-commercial purposes.
+Users may also distribute copies or share the original and adapted
+versions online within the scope specified in Section 4.
+
+
+3. Non-Commercial Use
+
+This License does not authorize any use primarily intended to obtain
+commercial advantage or monetary compensation, including the sale of
+the notes or their adaptations, their inclusion in paid courses or
+members-only resource packages, and their use for commercial promotion.
+
+Providing copies free of charge does not, in itself, establish that
+the use is non-commercial.
+
+
+4. Attribution, Scope of Sharing, and Share-Alike
+
+1. When sharing the Licensed Material, users must identify the title
+   of the notes and the original Author, retain existing attribution
+   and source notices, and provide both a link to the original
+   repository and either the full text of this License or a valid
+   link to it. Where the Author has not otherwise specified an
+   attribution name, the GitHub username associated with the original
+   publishing repository may be used. Where the original repository
+   is not public, its name and version information may be provided
+   to authorized recipients in place of the repository link.
+
+2. When sharing an adaptation, users must briefly describe the changes
+   made and license the adapted portions derived from the Licensed
+   Material under the same terms as this License. Users must not imply
+   that the Author, the course instructor, or the university endorses
+   the adaptation. Personal annotations or modifications need not be
+   made public.
+
+3. Versions made available by the Author only to specific individuals
+   (for example, through a private repository), together with their
+   adaptations, may be shared only among recipients expressly authorized
+   by the Author. Versions publicly released by the Author may be shared
+   with the public in accordance with this License. In either case,
+   the exclusion of third-party materials under Section 1 continues
+   to apply.
+
+
+5. Restrictions on Anthropic and Claude
+
+1. This License grants no rights whatsoever to Anthropic, PBC, its
+   affiliated entities, or any individuals or organizations acting
+   on their behalf, including rights to scrape, index, train, fine-tune,
+   or evaluate models using the Licensed Material.
+
+   An affiliated entity is any entity that controls, is controlled by,
+   or is under common control with Anthropic, PBC.
+
+2. Even for personal study or other non-commercial purposes, users
+   must not provide the Licensed Material or any adapted portions
+   thereof to the aforementioned parties, or submit such material
+   for processing by any models or services in the Claude family.
+
+   This restriction includes directly pasting content, uploading
+   files, authorizing Claude Code to read the notes, and invoking
+   Claude through third-party tools for retrieval, summarization,
+   translation, or any other form of processing.
+
+3. This Section applies to the original text, excerpts, and adapted
+   portions. Merely converting files into other formats, splitting
+   them into smaller parts, or transmitting them through other
+   services does not alter the scope of this Section.
+
+
+6. Miscellaneous
+
+All conditions of this License must be satisfied simultaneously.
+Any use beyond the scope of this License requires separate prior
+permission from the respective rights holders. Users who violate
+any of the foregoing conditions must immediately cease the violating
+use and remedy the violation.
+
+Where applicable law provides otherwise, such law shall prevail.
+
+These notes are provided "as is." The Author makes no warranty
+as to their completeness, accuracy, or fitness for any particular
+purpose.
+
+This License is an independent, custom license. The Author reserves
+all rights not expressly granted herein.
